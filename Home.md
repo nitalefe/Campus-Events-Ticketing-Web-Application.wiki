@@ -1,0 +1,1 @@
+We started discussing and assigning roles to each member. We were helping each other out to understand how git and git hub function. We met after our second tutorial to work and communicate with each other. We were able to start our ReadMe page.
