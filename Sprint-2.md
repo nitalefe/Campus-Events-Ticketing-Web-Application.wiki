@@ -10,7 +10,7 @@ Dependencies, CRUD, Testing (Postman, Unit Testing)
 ## Meeting - October 7
 Note for Zeyu : Figure out how to integrate the QR code into the list
 
-## Meeting - October 7
+## Meeting - October 8
 To Do for QR Code Functionality:
 - Link Fire base to Qrcode.js
 - Generator - Read attendees dictionary to generate unique string to generate qr code (ie. eventID concantenated with attendeeID)
