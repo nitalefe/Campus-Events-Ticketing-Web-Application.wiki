@@ -16,3 +16,6 @@ To Do for QR Code Functionality:
 - Generator - Read attendees dictionary to generate unique string to generate qr code (ie. eventID concantenated with attendeeID)
 - Scanner - Write to attendees dictionary that attendee has been scanned (if user is organizer)
 - Scanner - Open event web page upon scaning (if user is attendee)
+
+## Meeting - October 9
+**MUST DO THE GIT ACTION**
