@@ -19,3 +19,12 @@ To Do for QR Code Functionality:
 
 ## Meeting - October 9
 **MUST DO THE GIT ACTION**
+
+## Meeting - October 13
+Talked about what everyone will finish before the sprint 2 deadline:
+
+Clean up current UIs so that everything looks pretty
+
+Qr code generation, Qr code scanning, User interface for tickets
+
+Going to add edit event button that will redirect to edit event page
