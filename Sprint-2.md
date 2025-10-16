@@ -20,7 +20,7 @@ To Do for QR Code Functionality:
 ## Meeting - October 9
 **MUST DO THE GIT ACTION**
 
-## Meeting - October 13
+## Meeting - October 10
 Talked about what everyone will finish before the sprint 2 deadline:
 
 Clean up current UIs so that everything looks pretty
