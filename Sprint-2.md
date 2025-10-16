@@ -6,6 +6,10 @@ Dependencies, CRUD, Testing (Postman, Unit Testing)
    * Event Analytics (Nicolas)
    * Attendee List (Zeyu(Volatile))
    * QR code Scanner (Rakib, Daniel)
+   * Registration (Ayan)
+   * Unification (Ayan, Zeyu)
+
+  
 
 ## Meeting - October 7
 Note for Zeyu : Figure out how to integrate the QR code into the list
