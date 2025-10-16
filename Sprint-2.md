@@ -3,7 +3,7 @@
 Dependencies, CRUD, Testing (Postman, Unit Testing)
  ### Task Distribution:
    * Create Event (Nita, Ayan, Nicolas)
-   * Event Analytics (Jeff)
+   * Event Analytics (Jeff, Nicolas)
    * Attendee List (Zeyu(Volatile))
    * QR code Scanner (Rakib, Daniel)
 
