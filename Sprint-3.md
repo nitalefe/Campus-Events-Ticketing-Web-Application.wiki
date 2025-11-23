@@ -22,11 +22,11 @@ Checked progress for student-side feature
 ## Meeting – October 27
 Mid-sprint check and adding admin Feature
     ### Task Distribution for Student Event Experience:
-      * Approve Organizer Accounts: Jeff, Ayan
-      * Moderate Event Listings: Zeyu
-      * Global Statistics Dashboard: Nicolas
-      * Manage Organizations: Ayan
-      * Assign Roles: Ayan
+* Approve Organizer Accounts: Jeff, Ayan
+* Moderate Event Listings: Zeyu
+* Global Statistics Dashboard: Nicolas
+* Manage Organizations: Ayan
+* Assign Roles: Ayan
 
 ## Meeting - November 5
    ### Review of All features
