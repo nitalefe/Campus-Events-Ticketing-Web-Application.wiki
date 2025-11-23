@@ -30,23 +30,23 @@ Mid-sprint check and adding admin Feature
 
 ## Meeting - November 5
    ### Review of All features
-Event Discovery page functioning (needs minor UI polish).
+* Event Discovery page functioning (needs minor UI polish).
 
-Save Events fully integrated with Firestore.
+* Save Events fully integrated with Firestore.
 
-Claim Ticket working; tested with multiple user accounts.
+* Claim Ticket working; tested with multiple user accounts.
 
-Digital Ticket + QR Code generation complete.
+* Digital Ticket + QR Code generation complete.
 
-QR Code Scanner functional for both attendee and organizer flows.
+* QR Code Scanner functional for both attendee and organizer flows.
 
-Organizer Approval System functional.
+* Organizer Approval System functional.
 
-Event Moderation interface operational.
+* Event Moderation interface operational.
 
-Global Statistics Dashboard connected to live Firestore data.
+* Global Statistics Dashboard connected to live Firestore data.
 
-Organization Management CRUD complete.
+* Organization Management CRUD complete.
 
-Role Assignment functional within admin dashboard.
+* Role Assignment functional within admin dashboard.
 
