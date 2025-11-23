@@ -20,6 +20,7 @@ Checked progress for student-side feature
    * QR Code Delivery: confirmed data structure for tickets in Firestore
 
 ## Meeting – October 27
+Mid-sprint check and adding admin Feature
     ### Task Distribution for Student Event Experience:
       * Approve Organizer Accounts: Jeff, Ayan
       * Moderate Event Listings: Zeyu
@@ -29,4 +30,23 @@ Checked progress for student-side feature
 
 ## Meeting - November 5
    ### Review of All features
+Event Discovery page functioning (needs minor UI polish).
+
+Save Events fully integrated with Firestore.
+
+Claim Ticket working; tested with multiple user accounts.
+
+Digital Ticket + QR Code generation complete.
+
+QR Code Scanner functional for both attendee and organizer flows.
+
+Organizer Approval System functional.
+
+Event Moderation interface operational.
+
+Global Statistics Dashboard connected to live Firestore data.
+
+Organization Management CRUD complete.
+
+Role Assignment functional within admin dashboard.
 
