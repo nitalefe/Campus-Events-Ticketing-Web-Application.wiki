@@ -17,7 +17,7 @@ Progress follow-up and integration check across all new social/user features.
    * Personalized Feed: initial ranking system implemented.
    * One-Way Inbox: message broadcasting works for organizers and admins.
    * Roles: role verification for messaging still missing.
-  ###Action Items:
+  ##Action Items:
    * Nita + Jeff: finish profile editing page.
    * Daniel: integrate follow button into event organizer pages.
    * Rakib: improve feed ranking (time-based decay + category weighting).
