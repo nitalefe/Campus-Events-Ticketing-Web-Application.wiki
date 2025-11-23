@@ -10,6 +10,7 @@
    * Nicolas: One way Broadcasting system
 ## Meeting – November 12:
 Progress follow-up and integration check across all new social/user features.
+
 ###Discussion Points:
    * Profiles: UI completed; profile picture upload pipeline pending.
    * Following: follow/unfollow writes working, need to show "Following" list.
